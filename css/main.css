@@ -1,0 +1,115 @@
+.header_image {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url("../img/background_main_image.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    color: white;
+    font-size: 24px;
+}
+.container {
+    max-width: 1140px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+.header__content {
+    position: absolute;
+    left: 150px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.header__all_pages {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../img/background_all.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    color: white;
+    font-size: 24px;
+}
+
+.header {
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+    z-index: 30;
+    padding-top: 20px;
+    padding-left: 150px;
+}
+
+.navigation__ul {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+main {
+    max-width: 1140px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.navigation__ul li:not(:last-child) {
+    margin-right: 20px;
+}
+
+.footer {
+    width: 100%;
+    display: flex;
+    height: 200px;
+    background-color: black;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    color: white;
+}
+
+
+.main_name{
+    color:  rgb(112, 82, 6);
+    font-size: 66px;
+}
+
+.all_main_name{
+    color:  rgb(112, 82, 6);
+}
+
+#sale_h2{
+    font-style: italic;
+    font-weight: 400;
+}
+
+#booking_h2{
+    margin-bottom: 30px;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.button_booking {
+    background-color: rgb(112, 82, 6);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+/* Hover effect for the button */
+.button_booking:hover {
+    background-color: red;
+}
